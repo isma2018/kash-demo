@@ -1,0 +1,528 @@
+{
+ "questions": [
+  {
+   "id": "psy_q1",
+   "text": "Je m'organise toujours à l'avance et je planifie mes tâches.",
+   "dimension": "conscientiousness",
+   "subscale": "organization",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q2",
+   "text": "Je laisse souvent les choses en désordre et je m'y perds.",
+   "dimension": "conscientiousness",
+   "subscale": "organization",
+   "reverse": true,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q3",
+   "text": "Je mémorise mes échéances et je respecte mes deadlines.",
+   "dimension": "conscientiousness",
+   "subscale": "discipline",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q4",
+   "text": "Je procrastine souvent et je reporte les tâches importantes.",
+   "dimension": "conscientiousness",
+   "subscale": "discipline",
+   "reverse": true,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q5",
+   "text": "Je reste calme et maître de moi même dans les situations difficiles.",
+   "dimension": "neuroticism",
+   "subscale": "emotional_stability",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q6",
+   "text": "Je me laisse facilement submerger par le stress et l'anxiété.",
+   "dimension": "neuroticism",
+   "subscale": "anxiety",
+   "reverse": true,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q7",
+   "text": "J'aime explorer de nouvelles idées et apprendre de nouveaux sujets.",
+   "dimension": "openness",
+   "subscale": "intellectual_curiosity",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q8",
+   "text": "Je préfère rester dans ma zone de confort plutôt que d'essayer de nouvelles choses.",
+   "dimension": "openness",
+   "subscale": "openness_to_experience",
+   "reverse": true,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q9",
+   "text": "Je me sens énergisé quand je travaille en équipe et je communique facilement.",
+   "dimension": "extraversion",
+   "subscale": "sociability",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q10",
+   "text": "Je préfère travailler seul et j'évite les interactions sociales quand je peux.",
+   "dimension": "extraversion",
+   "subscale": "sociability",
+   "reverse": true,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q11",
+   "text": "Je prends en compte les opinions des autres avant de prendre une décision.",
+   "dimension": "agreeableness",
+   "subscale": "cooperation",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q12",
+   "text": "Je trouve difficile de travailler avec des personnes qui ne partagent pas mon avis.",
+   "dimension": "agreeableness",
+   "subscale": "cooperation",
+   "reverse": true,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q13",
+   "text": "Je termine toujours ce que je commence, même quand c'est difficile.",
+   "dimension": "grit",
+   "subscale": "perseverance",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q14",
+   "text": "J'ai souvent de nouveaux projets mais j'en abandonne la plupart rapidement.",
+   "dimension": "grit",
+   "subscale": "perseverance",
+   "reverse": true,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q15",
+   "text": "Je reste fidèle à mes objectifs à long terme, même sans résultats immédiats.",
+   "dimension": "grit",
+   "subscale": "consistency",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q16",
+   "text": "Mes intérêts changent souvent et j'ai du mal à maintenir une direction.",
+   "dimension": "grit",
+   "subscale": "consistency",
+   "reverse": true,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q17",
+   "text": "J'ai une routine quotidienne que je suis avec régularité.",
+   "dimension": "self_discipline",
+   "subscale": "routine",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q18",
+   "text": "Je travaille sur mes objectifs même quand je n'en ai pas envie.",
+   "dimension": "self_discipline",
+   "subscale": "willpower",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q19",
+   "text": "Je me laisse souvent distraire par mon téléphone ou les réseaux sociaux.",
+   "dimension": "self_discipline",
+   "subscale": "focus",
+   "reverse": true,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  },
+  {
+   "id": "psy_q20",
+   "text": "Je tiens un journal de bord ou un tracker pour suivre mes progrès.",
+   "dimension": "self_discipline",
+   "subscale": "self_monitoring",
+   "reverse": false,
+   "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": [
+     "Pas du tout d'accord",
+     "Pas d'accord",
+     "Neutre",
+     "D'accord",
+     "Tout à fait d'accord"
+    ]
+   }
+  }
+ ],
+ "challenges": [
+  {
+   "id": "elec-ohms-law-v1",
+   "title": "Loi d'Ohm et Analyse de Circuit",
+   "domain": "electrical",
+   "difficulty": "easy",
+   "estimated_time_minutes": 10,
+   "statement": "Un circuit comprend une source de tension de 12V connectée à deux résistances en série : R1 = 4Ω et R2 = 8Ω.\n\nQuestions:\n1. Quelle est la résistance équivalente du circuit ?\n2. Quelle est l'intensité du courant qui traverse le circuit ?\n3. Quelle est la tension aux bornes de R2 ?\n4. Quelle est la puissance dissipée par R1 ?",
+   "is_coding": false,
+   "test_cases": [
+    {
+     "name": "resistance_eq",
+     "question": "Quelle est la résistance équivalente ?"
+    },
+    {
+     "name": "current",
+     "question": "Quelle est l'intensité du courant ?"
+    },
+    {
+     "name": "voltage_r2",
+     "question": "Quelle est la tension aux bornes de R2 ?"
+    },
+    {
+     "name": "power_r1",
+     "question": "Quelle est la puissance dissipée par R1 ?"
+    }
+   ]
+  },
+  {
+   "id": "elec-plc-logic-v1",
+   "title": "Logique PLC — Contrôle de Moteur",
+   "domain": "electrical",
+   "difficulty": "medium",
+   "estimated_time_minutes": 15,
+   "statement": "Un automate PLC contrôle un moteur avec les conditions suivantes:\n- Le moteur démarre quand le bouton START est pressé ET le capteur de sécurité est actif\n- Le moteur s'arrête quand le bouton STOP est pressé OU le capteur de température détecte une surchauffe\n- Un voyant vert s'allume quand le moteur tourne\n- Un voyant rouge s'allume en cas de surchauffe\n\nQuestions:\n1. Écris l'équation booléenne pour la sortie MOTEUR\n2. Écris l'équation booléenne pour le voyant VERT\n3. Écris l'équation booléenne pour le voyant ROUGE\n4. Quel type de mémoire faut-il utiliser pour le bouton START ?",
+   "is_coding": false,
+   "test_cases": [
+    {
+     "name": "motor_eq",
+     "question": "Équation booléenne pour MOTEUR"
+    },
+    {
+     "name": "green_light",
+     "question": "Équation booléenne pour voyant VERT"
+    },
+    {
+     "name": "red_light",
+     "question": "Équation booléenne pour voyant ROUGE"
+    },
+    {
+     "name": "memory_type",
+     "question": "Type de mémoire pour START"
+    }
+   ]
+  },
+  {
+   "id": "mech-material-selection-v1",
+   "title": "Sélection de Matériau pour Structure",
+   "domain": "mechanical",
+   "difficulty": "medium",
+   "estimated_time_minutes": 15,
+   "statement": "Tu dois concevoir un arbre de transmission pour un système industriel.\nLe couple transmis est de 500 Nm, la vitesse de rotation est de 1500 tr/min.\nL'arbre doit résister à la fatigue et travailler à 80°C en continu.\n\nQuestions:\n1. Quels matériaux pourrais-tu envisager pour cet arbre ?\n2. Quel critère de résistance est le plus important ici ?\n3. Comment vérifier la résistance à la fatigue ?\n4. Quel traitement thermique recommanderais-tu ?",
+   "is_coding": false,
+   "test_cases": [
+    {
+     "name": "materials",
+     "question": "Quels matériaux envisager ?"
+    },
+    {
+     "name": "criterion",
+     "question": "Critère de résistance le plus important"
+    },
+    {
+     "name": "fatigue_check",
+     "question": "Comment vérifier la résistance à la fatigue ?"
+    },
+    {
+     "name": "heat_treatment",
+     "question": "Traitement thermique recommandé"
+    }
+   ]
+  },
+  {
+   "id": "qual-root-cause-v1",
+   "title": "Analyse de Cause Racine (Ishikawa)",
+   "domain": "quality",
+   "difficulty": "medium",
+   "estimated_time_minutes": 15,
+   "statement": "Dans une usine de production, le taux de défauts sur une ligne d'assemblage est passé de 2% à 7% en deux semaines.\n\nQuestions:\n1. Quelles sont les 5M de la méthode Ishikawa ?\n2. Comment procéder pour identifier la cause racine ?\n3. Quel outil statistique utiliser pour prioriser les causes ?\n4. Décris la démarche PDCA pour résoudre ce problème",
+   "is_coding": false,
+   "test_cases": [
+    {
+     "name": "5m",
+     "question": "Quelles sont les 5M ?"
+    },
+    {
+     "name": "root_cause_method",
+     "question": "Comment identifier la cause racine ?"
+    },
+    {
+     "name": "pareto",
+     "question": "Outil statistique pour prioriser ?"
+    },
+    {
+     "name": "pdca",
+     "question": "Démarche PDCA"
+    }
+   ]
+  },
+  {
+   "id": "logi-supply-chain-v1",
+   "title": "Optimisation de Chaîne Logistique",
+   "domain": "logistics",
+   "difficulty": "medium",
+   "estimated_time_minutes": 15,
+   "statement": "Une entreprise a 3 entrepôts (A, B, C) qui doivent livrer 4 clients (1, 2, 3, 4).\nCapacités: A=100, B=150, C=200 unités\nDemandes: 1=80, 2=120, 3=100, 4=150 unités\nCoûts de transport (dh/unité):\n  A→1:4, A→2:8, A→3:8, A→4:7\n  B→1:16, B→2:24, B→3:16, B→4:16\n  C→1:8, C→2:16, C→3:24, C→4:24\n\nQuestions:\n1. Quelle méthode utiliser pour résoudre ce problème ?\n2. Quelle est la solution initiale avec la méthode du coin nord-ouest ?\n3. Comment optimiser la solution ?\n4. Quel est le coût total minimal approximatif ?",
+   "is_coding": false,
+   "test_cases": [
+    {
+     "name": "method",
+     "question": "Quelle méthode utiliser ?"
+    },
+    {
+     "name": "initial_solution",
+     "question": "Solution initiale (coin nord-ouest) ?"
+    },
+    {
+     "name": "optimize",
+     "question": "Comment optimiser ?"
+    },
+    {
+     "name": "min_cost",
+     "question": "Coût total minimal approximatif ?"
+    }
+   ]
+  },
+  {
+   "id": "mgmt-project-planning-v1",
+   "title": "Planification de Projet — Diagramme de Gantt",
+   "domain": "management",
+   "difficulty": "medium",
+   "estimated_time_minutes": 15,
+   "statement": "Tu dois planifier un projet de développement d'un nouveau produit.\nTâches:\n- A: Étude de marché (3 semaines)\n- B: Conception (4 semaines, dépend de A)\n- C: Prototypage (3 semaines, dépend de B)\n- D: Tests (2 semaines, dépend de C)\n- E: Marketing (2 semaines, dépend de A)\n- F: Lancement (1 semaine, dépend de D et E)\n\nQuestions:\n1. Quelle est la durée totale du projet ?\n2. Quel est le chemin critique ?\n3. Quelles tâches ont une marge libre ?\n4. Comment réduire la durée du projet ?",
+   "is_coding": false,
+   "test_cases": [
+    {
+     "name": "total_duration",
+     "question": "Durée totale du projet ?"
+    },
+    {
+     "name": "critical_path",
+     "question": "Chemin critique ?"
+    },
+    {
+     "name": "free_slack",
+     "question": "Tâches avec marge libre ?"
+    },
+    {
+     "name": "reduce_duration",
+     "question": "Comment réduire la durée ?"
+    }
+   ]
+  }
+ ]
+}

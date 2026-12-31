@@ -1,5 +1,6 @@
 'use client';
 
+import { DEMO } from '@/lib/demo/api';
 import { AttitudeAssessmentRunner } from '@/components/abilities/assessment-runner';
 import { BarList, Panel, TextList } from '@/components/results/panels';
 import { DeepDiveHeader, LoadError, PageSkeleton } from '@/components/ui/deep-dive';
@@ -34,7 +35,7 @@ export default function AttitudeDeepDivePage() {
         }
       />
 
-      <AttitudeAssessmentRunner />
+      {!DEMO && <AttitudeAssessmentRunner />}
 
       {done && (
         <>

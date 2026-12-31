@@ -4,11 +4,12 @@ import { useState, FormEvent } from 'react';
 import { KashMark } from '@/components/ui/icons';
 import { KashFigure } from '@/components/ui/kash-figure';
 import { setAuthUser } from '@/lib/auth-context';
+import { DEMO } from '@/lib/demo/api';
 
 const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL ?? 'http://localhost:8000/api/v1';
 
 export default function LoginPage() {
-  const [email, setEmail] = useState('');
+  const [email, setEmail] = useState(DEMO ? 'candidat@demo.kash' : '');
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
@@ -62,8 +63,10 @@ export default function LoginPage() {
           <KashMark size={44} />
           <h1 className="page-title mt-6">Connexion à KASH</h1>
 
+          {DEMO && <p className="mt-3 text-ink-soft">Aucun compte n’est nécessaire : clique sur le bouton pour essayer.</p>}
+
           <form onSubmit={handleDevLogin} className="mt-8">
-            <label htmlFor="email" className="block font-medium">
+            <label htmlFor="email" className={DEMO ? 'hidden' : 'block font-medium'}>
               Adresse e-mail
             </label>
             <input
@@ -74,7 +77,7 @@ export default function LoginPage() {
               onChange={(e) => setEmail(e.target.value)}
               aria-invalid={error ? true : undefined}
               aria-describedby={error ? 'login-error' : undefined}
-              className="field mt-2 w-full"
+              className={DEMO ? 'hidden' : 'field mt-2 w-full'}
               required
             />
             {error && (
@@ -83,11 +86,11 @@ export default function LoginPage() {
               </p>
             )}
             <button type="submit" disabled={loading} className="btn-primary mt-5 w-full text-base">
-              {loading ? 'Connexion…' : 'Se connecter'}
+              {loading ? 'Connexion…' : DEMO ? 'Entrer dans la démo' : 'Se connecter'}
             </button>
           </form>
 
-          <div className="mt-10 border-t border-line pt-5">
+          <div className={DEMO ? 'hidden' : 'mt-10 border-t border-line pt-5'}>
             <p className="text-sm text-ink-faint">Version de démonstration : choisis un compte de test.</p>
             <div className="mt-3 flex flex-wrap gap-2">
               <button type="button" onClick={() => setEmail('dev.student@kash.local')} className="btn-secondary flex-1">

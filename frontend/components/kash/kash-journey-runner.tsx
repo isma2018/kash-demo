@@ -22,6 +22,7 @@ import type {
   HabitsInterviewAnswer,
 } from '@/lib/types';
 import type { MediaChoice } from '@/lib/media';
+import { DEMO } from '@/lib/demo/api';
 import { CameraCheck } from './camera-check';
 import { WebcamAudioRecorder } from './WebcamAudioRecorder';
 import type { WebcamAudioRecorderHandle } from './WebcamAudioRecorder';
@@ -849,6 +850,15 @@ export function KashJourneyRunner() {
               className={`${interviewReady ? 'btn-primary' : 'btn-secondary'} w-full sm:w-auto`}
             >
               {currentInterviewIndex < interviewQuestions.length - 1 ? 'Question suivante' : 'Terminer l’entretien'}
+            </button>
+          </div>
+        )}
+
+        {DEMO && !interviewDone && !interviewAnalysisLoading && (
+          <div className="mt-6 border-t border-line pt-5">
+            <p className="text-ink-soft">Pas de caméra ou de micro ? Tu peux passer l’entretien et voir un exemple de résultat.</p>
+            <button type="button" onClick={() => void submitHabitsInterview()} className="btn-secondary mt-3 w-full sm:w-auto">
+              Voir un exemple de résultat
             </button>
           </div>
         )}

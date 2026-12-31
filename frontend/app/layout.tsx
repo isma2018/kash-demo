@@ -6,6 +6,7 @@ import QueryProvider from '../providers/query-provider';
 import { ServiceWorkerRegister } from '../components/performance/service-worker-register';
 import { BrowserErrorGuard } from '../components/performance/browser-error-guard';
 import { AuthProvider } from '../lib/auth-context';
+import { DemoBanner } from '../components/demo-banner';
 import { TopNav } from '../components/layout/top-nav';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
   title: 'KASH, ton bilan professionnel',
   description:
     'Un bilan en quatre étapes pour connaître tes forces : Knowledge, Attitude, Skills et Habits.',
+  robots: process.env.NEXT_PUBLIC_DEMO === '1' ? { index: false, follow: false } : undefined,
 };
 
 export const viewport: Viewport = { themeColor: '#1E3A8A' };
@@ -59,6 +61,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </Script>
         <QueryProvider>
           <AuthProvider>
+            <DemoBanner />
             <TopNav />
             <div id="contenu" tabIndex={-1} className="outline-none">
               {children}
